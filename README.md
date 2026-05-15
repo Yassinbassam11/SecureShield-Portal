@@ -232,8 +232,6 @@ If files do not appear for the second user, check that:
 3. The recipient clicked **Refresh Files**.
 4. Any old server process was closed before running the updated code.
 
-## Submission Notes
+## Evidence Files
 
-The `results/` folder is kept because it contains benchmark evidence. The `data/encrypted/` folder is kept because it contains sample encrypted outputs. Python cache folders such as `__pycache__/` are not needed and should not be submitted.
-
-Before final submission, make sure the team has added any required handwritten verification scans and can explain each member's assigned files during the viva/video defense.
+The `results/` folder contains benchmark CSV/SVG evidence. The `data/encrypted/` folder contains sample encrypted outputs generated from the sample plaintext file.
