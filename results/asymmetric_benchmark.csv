@@ -1,0 +1,6 @@
+operation,seconds,peak_kib,input_size,output_size,expansion_ratio
+ElGamal key generation,0.654211,1.23,0,0,0.000
+ElGamal encrypt int,0.000636,0.43,8,81,10.125
+ElGamal decrypt int,0.000565,2.22,81,8,0.099
+ElGamal sign,0.000635,2.47,32,81,2.531
+ElGamal verify,0.000775,0.46,81,1,0.012

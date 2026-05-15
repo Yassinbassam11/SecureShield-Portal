@@ -1,0 +1,5 @@
+operation,seconds,throughput_kib_s,peak_kib,input_size,output_size,expansion_ratio
+Blowfish-CBC encrypt,1.382094,92.61,265.87,131072,131080,1.000
+Blowfish-CBC decrypt,1.308980,97.79,393.83,131080,131072,1.000
+ChaCha20 encrypt,2.422947,52.83,388.11,131072,131072,1.000
+ChaCha20 decrypt,2.372421,53.95,388.41,131072,131072,1.000

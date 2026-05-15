@@ -1,0 +1,5 @@
+SecureShield sample document.
+
+This file represents a sensitive internal memo that can be encrypted at rest
+with Blowfish-CBC or ChaCha20 by the benchmark and portal modules.
+

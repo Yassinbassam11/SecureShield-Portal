@@ -1,0 +1,5 @@
+operation,seconds,peak_kib,input_size,output_size,expansion_ratio
+Toy NTRU key generation,0.000091,1.00,0,0,0.000
+Toy NTRU authentication,0.000080,1.07,11,176,16.000
+ElGamal signature baseline,0.000717,2.66,24,81,3.375
+ElGamal verification baseline,0.000805,0.46,81,1,0.012
